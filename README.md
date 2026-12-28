@@ -10,7 +10,7 @@ Windows apps, shared for free. Free for personal and business use. Portable ZIP 
 |---|---|---|
 | **NoxEdit** | Text editor | [NoxEdit 1.1.0](https://github.com/novnox-dev/novnox-apps/releases/tag/noxedit-1.1.0) |
 | **Mosaix** | Database client | [Mosaix 1.0.0](https://github.com/novnox-dev/novnox-apps/releases/tag/mosaix-1.0.0) |
-| **NoxChecker** | PC status, disk and file checker | [NoxChecker 1.0.1](https://github.com/novnox-dev/novnox-apps/releases/tag/noxchecker-1.0.1) |
+| **NoxChecker** | PC status, disk and file checker | [NoxChecker 1.1.0](https://github.com/novnox-dev/novnox-apps/releases/tag/noxchecker-1.1.0) |
 
 ## NoxEdit
 
@@ -30,11 +30,11 @@ Query and edit MySQL, MariaDB, SQL Server, PostgreSQL, SQLite, Access, Oracle an
 
 ## NoxChecker
 
-Check your PC at a glance: CPU and memory use, free drive space, low disk space alerts. Folder sizes and what grew since the last scan, startups, updates and errors from the event log with explanations, file hashes.
+Check your PC at a glance: CPU and memory use, free drive space, low disk space alerts, also in a small window on the desktop. Folder sizes and what grew since the last scan, startups, updates and errors from the event log with explanations, file hashes.
 
 ![NoxChecker](images/noxchecker-en-2-problems.webp)
 
-[Details](https://novnox.dev/apps/) · [User manual](https://github.com/novnox-dev/novnox-apps/releases/download/noxchecker-1.0.1/NoxChecker-manual-en.html) · [License](licenses/NoxChecker-EULA.txt)
+[Details](https://novnox.dev/apps/) · [User manual](https://github.com/novnox-dev/novnox-apps/releases/download/noxchecker-1.1.0/NoxChecker-manual-en.html) · [License](licenses/NoxChecker-EULA.txt)
 
 ## Before you download
 

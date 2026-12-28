@@ -10,7 +10,7 @@ Windows용 프로그램을 무료로 공유합니다. 개인과 기업 모두 �
 |---|---|---|
 | **NoxEdit** | 텍스트 편집기 | [NoxEdit 1.1.0](https://github.com/novnox-dev/novnox-apps/releases/tag/noxedit-1.1.0) |
 | **Mosaix** | 데이터베이스 클라이언트 | [Mosaix 1.0.0](https://github.com/novnox-dev/novnox-apps/releases/tag/mosaix-1.0.0) |
-| **NoxChecker** | PC 상태, 디스크, 파일 점검 프로그램 | [NoxChecker 1.0.1](https://github.com/novnox-dev/novnox-apps/releases/tag/noxchecker-1.0.1) |
+| **NoxChecker** | PC 상태, 디스크, 파일 점검 프로그램 | [NoxChecker 1.1.0](https://github.com/novnox-dev/novnox-apps/releases/tag/noxchecker-1.1.0) |
 
 ## NoxEdit
 
@@ -30,11 +30,11 @@ MySQL, MariaDB, SQL Server, PostgreSQL, SQLite, Access, Oracle, ODBC 를 한 프
 
 ## NoxChecker
 
-PC 상태를 한눈에 체크: CPU·메모리 사용량, 드라이브 남은 공간, 디스크 부족 알림. 폴더 용량과 지난 검사보다 늘어난 곳, 이벤트 로그의 부팅·업데이트·오류를 설명과 함께 표시, 파일 해시.
+PC 상태를 한눈에 체크: CPU·메모리 사용량, 드라이브 남은 공간, 디스크 부족 알림, 바탕 화면의 작은 상태 창. 폴더 용량과 지난 검사보다 늘어난 곳, 이벤트 로그의 부팅·업데이트·오류를 설명과 함께 표시, 파일 해시.
 
 ![NoxChecker](images/noxchecker-ko-2-problems.webp)
 
-[자세히](https://novnox.dev/ko/apps/) · [사용 설명서](https://github.com/novnox-dev/novnox-apps/releases/download/noxchecker-1.0.1/NoxChecker-manual-ko.html) · [라이선스](licenses/NoxChecker-EULA.txt)
+[자세히](https://novnox.dev/ko/apps/) · [사용 설명서](https://github.com/novnox-dev/novnox-apps/releases/download/noxchecker-1.1.0/NoxChecker-manual-ko.html) · [라이선스](licenses/NoxChecker-EULA.txt)
 
 ## 다운로드 전에
 
