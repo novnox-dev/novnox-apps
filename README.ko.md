@@ -18,7 +18,7 @@ Windows용 프로그램을 무료로 공유합니다. 개인과 기업 모두 �
 
 ![NoxEdit](images/noxedit-ko-1-main.webp)
 
-[자세히](https://novnox.dev/ko/noxedit/) · [라이선스](licenses/NoxEdit-EULA.txt)
+[자세히](https://novnox.dev/ko/noxedit/) · [사용 설명서](https://github.com/novnox-dev/novnox-apps/releases/download/noxedit-1.1.0/NoxEdit-manual-ko.html) · [라이선스](licenses/NoxEdit-EULA.txt)
 
 ## Mosaix
 
@@ -26,7 +26,7 @@ MySQL, MariaDB, SQL Server, PostgreSQL, SQLite, Access, Oracle, ODBC 를 한 프
 
 ![Mosaix](images/mosaix-ko-2-dark.webp)
 
-[자세히](https://novnox.dev/ko/apps/) · [라이선스](licenses/Mosaix-EULA.txt)
+[자세히](https://novnox.dev/ko/apps/) · [사용 설명서](https://github.com/novnox-dev/novnox-apps/releases/download/mosaix-1.0.0/Mosaix-manual-ko.html) · [라이선스](licenses/Mosaix-EULA.txt)
 
 ## NoxChecker
 
@@ -34,7 +34,7 @@ PC 상태를 한눈에 체크: CPU·메모리 사용량, 드라이브 남은 공
 
 ![NoxChecker](images/noxchecker-ko-2-problems.webp)
 
-[자세히](https://novnox.dev/ko/apps/) · [라이선스](licenses/NoxChecker-EULA.txt)
+[자세히](https://novnox.dev/ko/apps/) · [사용 설명서](https://github.com/novnox-dev/novnox-apps/releases/download/noxchecker-1.0.1/NoxChecker-manual-ko.html) · [라이선스](licenses/NoxChecker-EULA.txt)
 
 ## 다운로드 전에
 
