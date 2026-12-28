@@ -1,0 +1,122 @@
+﻿NoxChecker 사용권 (버전 1.0.1, 2026-12-28)
+Copyright © 2026 NovNoX. https://novnox.dev/
+
+NoxChecker(이하 "본 소프트웨어")를 실행하면 아래 내용에 동의한 것으로 봅니다. 동의하지 않으면 사용하지 말고 지워 주세요.
+이 글에서 "NovNoX"는 홈페이지 https://novnox.dev/ 를 운영하며 NoxChecker 를 만든 개발자를 뜻합니다.
+
+1. 무료 사용
+   본 소프트웨어의 이 버전은 개인, 회사, 기관 누구나 업무용을 포함해 무료로 쓸 수 있습니다. PC 수와 기간에 제한이 없습니다.
+
+2. 나누어 주기
+   제공된 ZIP 파일을 수정하거나 변경하지 않은 원본 그대로, 금전적 대가 없이 자유롭게 배포하고 공유할 수 있습니다.
+   사용자 본인이나 소속된 회사, 기관 안에서 사용하기 위해 실행 파일만 복사하는 것은 허용합니다.
+   다만, 다음 행위는 NovNoX 의 사전 허락이 필요합니다.
+   - ZIP 파일에서 실행 파일 등 일부만 꺼내어 본인이나 소속된 회사, 기관 밖의 다른 사람에게 배포하는 행위
+   - 본 소프트웨어를 판매하거나 유료로 제공하는 행위
+   - 본 소프트웨어를 임대하거나 대여하는 행위
+   - 다른 소프트웨어 또는 제품에 포함하여 재배포하는 행위
+   - 원본 파일이나 구성 내용을 수정 또는 변형하여 배포하는 행위
+
+3. 금지 사항
+   본 소프트웨어의 무단 수정, 변형, 2차 저작물 제작, 역설계, 디컴파일 및 디스어셈블을 금지합니다.
+   저작권 표시 및 기타 권리 고지의 무단 삭제 또는 변경을 금지합니다.
+
+4. 권리
+   NoxChecker 의 저작권은 NovNoX 에 있습니다.
+   본 사용권은 사용자에게 소프트웨어를 사용할 수 있는 권리만 부여하며,
+   소프트웨어 자체에 대한 소유권이나 지식재산권을 이전하는 것은 아닙니다.
+
+5. 자료와 백업
+   본 소프트웨어는 사용자가 직접 선택하고 확인한 파일 및 폴더를 휴지통으로 이동하거나 완전히 삭제하는 기능을 제공합니다.
+   두 기능은 처음에 꺼져 있으며, 사용자가 설정에서 켠 경우에만 사용할 수 있습니다. 완전히 삭제한 파일과 폴더는 되돌릴 수 없습니다.
+   사용자는 해당 기능을 사용하기 전에 대상 파일과 폴더를 충분히 확인해야 하며, 중요한 자료는 반드시 별도로 백업하시기 바랍니다.
+   PC 상태 정보, PC 기록과 그 설명 및 해시 검사 결과는 참고 목적으로 제공됩니다.
+   이러한 정보는 PC 고장의 원인이나 파일의 안전성을 확정적으로 판정하는 자료가 아닙니다.
+
+6. 개인정보
+   본 소프트웨어는 사용 정보, 검사 결과 및 PC 기록을 외부 서버 또는 NovNoX 에 전송하지 않습니다.
+   설정 정보와 검사 기록(폴더 이름 및 크기 등)은 사용자의 PC 에 저장되며, 본 소프트웨어는 이를 외부로 전송하지 않습니다.
+
+7. 보증과 책임
+   본 소프트웨어는 무료로 제공되며, 별도의 보증 없이 현재 제공되는 상태 그대로(As-Is) 배포됩니다.
+   개발자는 소프트웨어의 안정적인 작동과 지속적인 개선을 위해 노력하지만,
+   모든 사용 환경에서 오류 없이 작동하거나 특정 목적에 적합함을 보증하지 않습니다.
+   사용자는 소프트웨어 사용에 따른 결과를 직접 확인하고,
+   중요한 자료를 사전에 백업하는 등 필요한 주의를 기울여야 합니다.
+
+   본 소프트웨어의 사용 또는 사용 불능으로 인해 발생하는 데이터 손실 및 기타 직·간접적인 손해에 대하여
+   NovNoX 는 관련 법령이 허용하는 범위 내에서 책임을 지지 않습니다.
+   새 버전 소식은 홈페이지(https://novnox.dev/)에서 알려 드립니다.
+
+8. 그 밖에
+   이 사용권을 어기면 사용할 권리가 끝나며, 본 소프트웨어를 지워야 합니다.
+   새 버전에는 그 버전에 들어 있는 사용권이 적용됩니다.
+   대한민국 법을 따르며, 한글과 영문의 뜻이 다르면 한글이 우선합니다.
+   본 사용권의 각 조항은 관련 법령이 허용하는 범위 내에서 적용됩니다.
+
+
+======================================================================
+
+
+NoxChecker License Agreement (version 1.0.1, 2026-12-28)
+Copyright © 2026 NovNoX. https://novnox.dev/
+
+By running NoxChecker (the "Software"), you agree to the terms below. If you do not agree, do not use it and delete it.
+In this agreement, "NovNoX" means the developer of NoxChecker, who operates https://novnox.dev/.
+
+1. Free use
+   Anyone may use this version of the Software free of charge, including individuals, companies and other
+   organizations, and including use at work. There is no limit on the number of computers or on time.
+
+2. Sharing
+   You may freely distribute and share the original ZIP file, unmodified and without charge.
+   You may copy the program file alone for your own use or for use within your company or organization.
+   The following require prior permission from NovNoX:
+   - taking the program file or any other part out of the ZIP file and distributing it to others outside
+     your own company or organization
+   - selling the Software or providing it for a fee
+   - renting or lending the Software
+   - redistributing it as part of other software or another product
+   - distributing it with the original files or contents modified or altered
+
+3. Restrictions
+   You may not modify, adapt, create derivative works of, reverse engineer, decompile or disassemble the
+   Software without permission.
+   You may not remove or change copyright notices or other proprietary notices without permission.
+
+4. Ownership
+   NovNoX owns the copyright in NoxChecker.
+   This agreement gives you only the right to use the Software. It does not transfer ownership of the
+   Software or any intellectual property rights in it.
+
+5. Your data and backups
+   The Software can move files and folders that you selected and confirmed yourself to the Recycle Bin, or
+   delete them permanently. Both functions are off at first and work only after you turn them on in the
+   settings. Files and folders that were deleted permanently cannot be restored.
+   Check the files and folders carefully before you use these functions, and keep a separate backup of
+   important data.
+   The PC status, the PC records with their explanations and the hash results are provided for reference.
+   They do not conclusively determine the cause of a PC fault or whether a file is safe.
+
+6. Privacy
+   The Software does not send usage information, scan results or PC records to external servers or to NovNoX.
+   Settings and kept scans (such as folder names and sizes) are stored on your PC, and the Software does not
+   send them anywhere.
+
+7. Warranty and liability
+   The Software is provided free of charge and "as is", without warranty of any kind.
+   The developer works to keep the Software stable and to keep improving it, but does not guarantee that it
+   runs without errors in every environment or that it is fit for a particular purpose.
+   You are responsible for checking the results of using the Software and for taking the necessary care,
+   such as backing up important data beforehand.
+
+   To the extent permitted by applicable law, NovNoX is not liable for loss of data or any other direct or
+   indirect damages arising from the use of, or inability to use, the Software.
+   News about new versions is posted at https://novnox.dev/.
+
+8. General
+   If you break these terms, your right to use the Software ends and you must delete it.
+   Each new version is covered by the agreement included with that version.
+   This agreement is governed by the laws of the Republic of Korea. If the Korean and English texts
+   differ, the Korean text prevails.
+   Each provision of this agreement applies to the extent permitted by applicable law.

@@ -1,0 +1,133 @@
+﻿MOSAIX 사용권 (버전 1.0.0, 2026-12-28)
+Copyright © 2026 NovNoX. https://novnox.dev/
+
+MOSAIX(이하 "본 소프트웨어")를 실행하면 아래 내용에 동의한 것으로 봅니다. 동의하지 않으면 사용하지 말고 지워 주세요.
+이 글에서 "NovNoX"는 홈페이지 https://novnox.dev/ 를 운영하며 MOSAIX 를 만든 개발자를 뜻합니다.
+
+1. 무료 사용
+   본 소프트웨어의 이 버전은 개인, 회사, 기관 누구나 업무용을 포함해 무료로 쓸 수 있습니다. PC 수와 기간에 제한이 없습니다.
+
+2. 나누어 주기
+   제공된 ZIP 파일을 수정하거나 변경하지 않은 원본 그대로, 금전적 대가 없이 자유롭게 배포하고 공유할 수 있습니다.
+   사용자 본인이나 소속된 회사, 기관 안에서 사용하기 위해 실행에 필요한 파일만 복사하는 것은 허용합니다.
+   다만, 다음 행위는 NovNoX 의 사전 허락이 필요합니다.
+   - ZIP 파일에서 실행 파일 등 일부만 꺼내어 본인이나 소속된 회사, 기관 밖의 다른 사람에게 배포하는 행위
+   - 본 소프트웨어를 판매하거나 유료로 제공하는 행위
+   - 본 소프트웨어를 임대하거나 대여하는 행위
+   - 다른 소프트웨어 또는 제품에 포함하여 재배포하는 행위
+   - 원본 파일이나 구성 내용을 수정 또는 변형하여 배포하는 행위
+
+3. 금지 사항
+   본 소프트웨어의 무단 수정, 변형, 2차 저작물 제작, 역설계, 디컴파일 및 디스어셈블을 금지합니다.
+   저작권 표시 및 기타 권리 고지의 무단 삭제 또는 변경을 금지합니다.
+   다만, lang 폴더의 언어 파일을 직접 사용하기 위해 고치거나 다른 언어로 번역해 더하는 것은 허용합니다.
+
+4. 권리
+   MOSAIX 의 저작권은 NovNoX 에 있습니다.
+   본 사용권은 사용자에게 소프트웨어를 사용할 수 있는 권리만 부여하며,
+   소프트웨어 자체에 대한 소유권이나 지식재산권을 이전하는 것은 아닙니다.
+   함께 들어 있는 제3자의 구성 요소에는 각각의 조건이 적용되며, 본 사용권은 그 조건에서 허용하는 권리를 제한하지 않습니다.
+   자세한 내용은 THIRD-PARTY-NOTICES.txt 를 보세요.
+
+5. 자료와 백업
+   본 소프트웨어는 사용자가 실행한 문장이나 결과 표에서 고친 내용에 따라 데이터베이스의 자료와 구조를 변경하거나 삭제할 수 있습니다.
+   커밋한 변경과 실행하는 즉시 확정되는 문장은 롤백으로 되돌릴 수 없습니다.
+   사용자는 실행하기 전에 문장과 접속한 데이터베이스를 충분히 확인해야 하며, 중요한 자료는 반드시 별도로 백업하시기 바랍니다.
+   접속하고 사용할 권한이 있는 데이터베이스에만 사용해야 합니다.
+
+6. 개인정보
+   본 소프트웨어는 사용 정보, 연결 정보 및 데이터베이스의 자료를 NovNoX 에 전송하지 않습니다.
+   사용자가 연결한 데이터베이스와는 접속에 필요한 정보, 실행한 문장 및 자료를 주고받습니다.
+   그 밖의 외부 서버에는 이러한 정보를 전송하지 않습니다.
+   연결 정보, 설정 및 실행 기록(실행한 문장 포함)은 프로그램 폴더 또는 Windows 사용자 폴더에,
+   쿼리 기록은 Windows 사용자 폴더에 저장됩니다.
+
+7. 보증과 책임
+   본 소프트웨어는 무료로 제공되며, 별도의 보증 없이 현재 제공되는 상태 그대로(As-Is) 배포됩니다.
+   개발자는 소프트웨어의 안정적인 작동과 지속적인 개선을 위해 노력하지만,
+   모든 사용 환경에서 오류 없이 작동하거나 특정 목적에 적합함을 보증하지 않습니다.
+   사용자는 소프트웨어 사용에 따른 결과를 직접 확인하고,
+   중요한 자료를 사전에 백업하는 등 필요한 주의를 기울여야 합니다.
+
+   본 소프트웨어의 사용 또는 사용 불능으로 인해 발생하는 데이터 손실 및 기타 직·간접적인 손해에 대하여
+   NovNoX 는 관련 법령이 허용하는 범위 내에서 책임을 지지 않습니다.
+   새 버전 소식은 홈페이지(https://novnox.dev/)에서 알려 드립니다.
+
+8. 그 밖에
+   이 사용권을 어기면 사용할 권리가 끝나며, 본 소프트웨어를 지워야 합니다.
+   새 버전에는 그 버전에 들어 있는 사용권이 적용됩니다.
+   대한민국 법을 따르며, 한글과 영문의 뜻이 다르면 한글이 우선합니다.
+   본 사용권의 각 조항은 관련 법령이 허용하는 범위 내에서 적용됩니다.
+
+
+======================================================================
+
+
+MOSAIX License Agreement (version 1.0.0, 2026-12-28)
+Copyright © 2026 NovNoX. https://novnox.dev/
+
+By running MOSAIX (the "Software"), you agree to the terms below. If you do not agree, do not use it and delete it.
+In this agreement, "NovNoX" means the developer of MOSAIX, who operates https://novnox.dev/.
+
+1. Free use
+   Anyone may use this version of the Software free of charge, including individuals, companies and other
+   organizations, and including use at work. There is no limit on the number of computers or on time.
+
+2. Sharing
+   You may freely distribute and share the original ZIP file, unmodified and without charge.
+   For your own use, or for use within your company or organization, you may also copy just the files
+   needed to run the Software.
+   The following require prior permission from NovNoX:
+   - taking the program file or any other part out of the ZIP file and distributing it to others outside
+     your own company or organization
+   - selling the Software or providing it for a fee
+   - renting or lending the Software
+   - redistributing it as part of other software or another product
+   - distributing it with the original files or contents modified or altered
+
+3. Restrictions
+   You may not modify, adapt, create derivative works of, reverse engineer, decompile or disassemble the
+   Software without permission.
+   You may not remove or change copyright notices or other proprietary notices without permission.
+   However, you may edit the language files in the lang folder, or add translations into other languages,
+   for your own use.
+
+4. Ownership
+   NovNoX owns the copyright in MOSAIX.
+   This agreement gives you only the right to use the Software. It does not transfer ownership of the
+   Software or any intellectual property rights in it.
+   Third-party components included with the Software are covered by their own terms, and this agreement does
+   not limit the rights granted by those terms. See THIRD-PARTY-NOTICES.txt.
+
+5. Your data and backups
+   The Software can change or delete data and structures in a database, according to the statements you run
+   and the changes you make in the result grid.
+   Changes that were committed, and statements that take effect as soon as they run, cannot be rolled back.
+   Check the statement and the connected database carefully before you run anything, and keep a separate
+   backup of important data.
+   Use the Software only with databases you are authorized to access and use.
+
+6. Privacy
+   The Software does not send usage information, connection details or data in your databases to NovNoX.
+   It exchanges the details needed to connect, the statements you run and data with the databases you
+   connect to. It does not send this information to any other external server.
+   Connection details, settings and the run log (including the statements you ran) are stored in the
+   program folder or in your Windows user folder. The query history is stored in your Windows user folder.
+
+7. Warranty and liability
+   The Software is provided free of charge and "as is", without warranty of any kind.
+   The developer works to keep the Software stable and to keep improving it, but does not guarantee that it
+   runs without errors in every environment or that it is fit for a particular purpose.
+   You are responsible for checking the results of using the Software and for taking the necessary care,
+   such as backing up important data beforehand.
+
+   To the extent permitted by applicable law, NovNoX is not liable for loss of data or any other direct or
+   indirect damages arising from the use of, or inability to use, the Software.
+   News about new versions is posted at https://novnox.dev/.
+
+8. General
+   If you break these terms, your right to use the Software ends and you must delete it.
+   Each new version is covered by the agreement included with that version.
+   This agreement is governed by the laws of the Republic of Korea. If the Korean and English texts
+   differ, the Korean text prevails.
+   Each provision of this agreement applies to the extent permitted by applicable law.
