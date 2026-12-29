@@ -9,7 +9,7 @@ Windows apps, shared for free. Free for personal and business use. Portable ZIP 
 | App | What it is | Download |
 |---|---|---|
 | **NoxEdit** | Text editor | [NoxEdit 1.2.0](https://github.com/novnox-dev/novnox-apps/releases/tag/noxedit-1.2.0) |
-| **Mosaix** | Database client | [Mosaix 1.0.0](https://github.com/novnox-dev/novnox-apps/releases/tag/mosaix-1.0.0) |
+| **Mosaix** | Database client | [Mosaix 1.1.0](https://github.com/novnox-dev/novnox-apps/releases/tag/mosaix-1.1.0) |
 | **NoxChecker** | PC status, disk and file checker | [NoxChecker 1.1.0](https://github.com/novnox-dev/novnox-apps/releases/tag/noxchecker-1.1.0) |
 
 ## NoxEdit
@@ -26,7 +26,7 @@ Query and edit MySQL, MariaDB, SQL Server, PostgreSQL, SQLite, Access, Oracle an
 
 ![Mosaix](images/mosaix-en-2-dark.webp)
 
-[Details](https://novnox.dev/apps/) · [User manual](https://github.com/novnox-dev/novnox-apps/releases/download/mosaix-1.0.0/Mosaix-manual-en.html) · [License](licenses/Mosaix-EULA.txt)
+[Details](https://novnox.dev/apps/) · [User manual](https://github.com/novnox-dev/novnox-apps/releases/download/mosaix-1.1.0/Mosaix-manual-en.html) · [License](licenses/Mosaix-EULA.txt)
 
 ## NoxChecker
 
