@@ -8,7 +8,7 @@ Windows용 프로그램을 무료로 공유합니다. 개인과 기업 모두 �
 
 | 프로그램 | 종류 | 다운로드 |
 |---|---|---|
-| **NoxEdit** | 텍스트 편집기 | [NoxEdit 1.1.0](https://github.com/novnox-dev/novnox-apps/releases/tag/noxedit-1.1.0) |
+| **NoxEdit** | 텍스트 편집기 | [NoxEdit 1.2.0](https://github.com/novnox-dev/novnox-apps/releases/tag/noxedit-1.2.0) |
 | **Mosaix** | 데이터베이스 클라이언트 | [Mosaix 1.0.0](https://github.com/novnox-dev/novnox-apps/releases/tag/mosaix-1.0.0) |
 | **NoxChecker** | PC 상태, 디스크, 파일 점검 프로그램 | [NoxChecker 1.1.0](https://github.com/novnox-dev/novnox-apps/releases/tag/noxchecker-1.1.0) |
 
@@ -18,7 +18,7 @@ Windows용 프로그램을 무료로 공유합니다. 개인과 기업 모두 �
 
 ![NoxEdit](images/noxedit-ko-1-main.webp)
 
-[자세히](https://novnox.dev/ko/noxedit/) · [사용 설명서](https://github.com/novnox-dev/novnox-apps/releases/download/noxedit-1.1.0/NoxEdit-manual-ko.html) · [라이선스](licenses/NoxEdit-EULA.txt)
+[자세히](https://novnox.dev/ko/noxedit/) · [사용 설명서](https://github.com/novnox-dev/novnox-apps/releases/download/noxedit-1.2.0/NoxEdit-manual-ko.html) · [라이선스](licenses/NoxEdit-EULA.txt)
 
 ## Mosaix
 
