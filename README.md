@@ -10,7 +10,7 @@ Windows apps, shared for free. Free for personal and business use. Portable ZIP 
 |---|---|---|
 | **NoxEdit** | Text editor | [NoxEdit 1.2.0](https://github.com/novnox-dev/novnox-apps/releases/tag/noxedit-1.2.0) |
 | **Mosaix** | Database client | [Mosaix 1.1.0](https://github.com/novnox-dev/novnox-apps/releases/tag/mosaix-1.1.0) |
-| **NoxChecker** | PC status, disk and file checker | [NoxChecker 1.1.0](https://github.com/novnox-dev/novnox-apps/releases/tag/noxchecker-1.1.0) |
+| **NoxChecker** | PC status, disk and file checker | [NoxChecker 1.2.0](https://github.com/novnox-dev/novnox-apps/releases/tag/noxchecker-1.2.0) |
 
 ## NoxEdit
 
@@ -34,7 +34,7 @@ Check your PC at a glance: CPU and memory use, free drive space, low disk space 
 
 ![NoxChecker](images/noxchecker-en-2-problems.webp)
 
-[Details](https://novnox.dev/apps/) · [User manual](https://github.com/novnox-dev/novnox-apps/releases/download/noxchecker-1.1.0/NoxChecker-manual-en.html) · [License](licenses/NoxChecker-EULA.txt)
+[Details](https://novnox.dev/apps/) · [User manual](https://github.com/novnox-dev/novnox-apps/releases/download/noxchecker-1.2.0/NoxChecker-manual-en.html) · [License](licenses/NoxChecker-EULA.txt)
 
 ## Before you download
 
