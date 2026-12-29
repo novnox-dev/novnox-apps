@@ -1,4 +1,4 @@
-﻿NoxEdit License (버전 1.2.0, 2026-12-29)
+﻿NoxEdit License (버전 1.2.1, 2026-12-29)
 Copyright © 2026 NovNoX. https://novnox.dev/
 
 NoxEdit(이하 "본 소프트웨어")를 실행하면 아래 내용에 동의한 것으로 봅니다. 동의하지 않으면 사용하지 말고 지워 주세요.
@@ -66,7 +66,7 @@ NoxEdit(이하 "본 소프트웨어")를 실행하면 아래 내용에 동의한
 ======================================================================
 
 
-NoxEdit License Agreement (version 1.2.0, 2026-12-29)
+NoxEdit License Agreement (version 1.2.1, 2026-12-29)
 Copyright © 2026 NovNoX. https://novnox.dev/
 
 By running NoxEdit (the "Software"), you agree to the terms below. If you do not agree, do not use it and delete it.

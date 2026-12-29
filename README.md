@@ -8,9 +8,9 @@ Windows apps, shared for free. Free for personal and business use. Portable ZIP 
 
 | App | What it is | Download |
 |---|---|---|
-| **NoxEdit** | Text editor | [NoxEdit 1.2.0](https://github.com/novnox-dev/novnox-apps/releases/tag/noxedit-1.2.0) |
+| **NoxEdit** | Text editor | [NoxEdit 1.2.1](https://github.com/novnox-dev/novnox-apps/releases/tag/noxedit-1.2.1) |
 | **Mosaix** | Database client | [Mosaix 1.1.0](https://github.com/novnox-dev/novnox-apps/releases/tag/mosaix-1.1.0) |
-| **NoxChecker** | PC status, disk and file checker | [NoxChecker 1.2.0](https://github.com/novnox-dev/novnox-apps/releases/tag/noxchecker-1.2.0) |
+| **NoxChecker** | PC status, disk and file checker | [NoxChecker 1.2.1](https://github.com/novnox-dev/novnox-apps/releases/tag/noxchecker-1.2.1) |
 
 ## NoxEdit
 
@@ -18,7 +18,7 @@ As simple to use as Notepad, for plain text, SQL, JSON, XML, CSV, Markdown and c
 
 ![NoxEdit](images/noxedit-en-1-main.webp)
 
-[Details](https://novnox.dev/noxedit/) · [User manual](https://github.com/novnox-dev/novnox-apps/releases/download/noxedit-1.2.0/NoxEdit-manual-en.html) · [License](licenses/NoxEdit-EULA.txt)
+[Details](https://novnox.dev/noxedit/) · [User manual](https://github.com/novnox-dev/novnox-apps/releases/download/noxedit-1.2.1/NoxEdit-manual-en.html) · [License](licenses/NoxEdit-EULA.txt)
 
 ## Mosaix
 
@@ -34,7 +34,7 @@ Check your PC at a glance: CPU and memory use, free drive space, low disk space 
 
 ![NoxChecker](images/noxchecker-en-2-problems.webp)
 
-[Details](https://novnox.dev/apps/) · [User manual](https://github.com/novnox-dev/novnox-apps/releases/download/noxchecker-1.2.0/NoxChecker-manual-en.html) · [License](licenses/NoxChecker-EULA.txt)
+[Details](https://novnox.dev/apps/) · [User manual](https://github.com/novnox-dev/novnox-apps/releases/download/noxchecker-1.2.1/NoxChecker-manual-en.html) · [License](licenses/NoxChecker-EULA.txt)
 
 ## Before you download
 
