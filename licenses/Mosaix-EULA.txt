@@ -1,5 +1,5 @@
-﻿MOSAIX 사용권 (버전 1.1.0, 2026-12-29)
-Copyright © 2026 NovNoX. https://novnox.dev/
+﻿MOSAIX 사용권 (버전 1.2.0, 2027-01-01)
+Copyright © 2026-2027 NovNoX. https://novnox.dev/
 
 MOSAIX(이하 "본 소프트웨어")를 실행하면 아래 내용에 동의한 것으로 봅니다. 동의하지 않으면 사용하지 말고 지워 주세요.
 이 글에서 "NovNoX"는 홈페이지 https://novnox.dev/ 를 운영하며 MOSAIX 를 만든 개발자를 뜻합니다.
@@ -63,8 +63,8 @@ MOSAIX(이하 "본 소프트웨어")를 실행하면 아래 내용에 동의한 
 ======================================================================
 
 
-MOSAIX License Agreement (version 1.1.0, 2026-12-29)
-Copyright © 2026 NovNoX. https://novnox.dev/
+MOSAIX License Agreement (version 1.2.0, 2027-01-01)
+Copyright © 2026-2027 NovNoX. https://novnox.dev/
 
 By running MOSAIX (the "Software"), you agree to the terms below. If you do not agree, do not use it and delete it.
 In this agreement, "NovNoX" means the developer of MOSAIX, who operates https://novnox.dev/.
